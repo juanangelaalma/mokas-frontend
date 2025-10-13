@@ -54,6 +54,13 @@ import { ReactComponent as ChatIcon } from "./chat.svg?react";
 import { ReactComponent as MoreDotIcon } from "./moredot.svg?react";
 import { ReactComponent as AlertHexaIcon } from "./alert-hexa.svg?react";
 import { ReactComponent as ErrorHexaIcon } from "./info-hexa.svg?react";
+import { ReactComponent as ReportIcon } from "./report.svg?react"
+import { ReactComponent as SalesIcon } from "./sales.svg?react"
+import { ReactComponent as PurchaseIcon } from "./purchase.svg?react"
+import { ReactComponent as ProductIcon } from "./product.svg?react"
+import { ReactComponent as CashBankIcon } from "./cash-bank.svg?react"
+import { ReactComponent as ExpenseIcon } from "./expense.svg?react"
+import { ReactComponent as ContactIcon } from "./contact.svg?react"
 
 export {
   ErrorHexaIcon,
@@ -112,4 +119,11 @@ export {
   ChatIcon,
   AngleLeftIcon,
   AngleRightIcon,
+  ReportIcon,
+  SalesIcon,
+  PurchaseIcon,
+  ProductIcon,
+  CashBankIcon,
+  ExpenseIcon,
+  ContactIcon,
 };
