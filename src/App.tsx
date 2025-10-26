@@ -18,6 +18,7 @@ import Blank from "./pages/Blank";
 import AppLayout from "./layout/AppLayout";
 import { ScrollToTop } from "./components/common/ScrollToTop";
 import Home from "./pages/Dashboard/Home";
+import SignUpSuccess from "./pages/Success/SignUpSuccess";
 
 export default function App() {
   return (
@@ -56,6 +57,8 @@ export default function App() {
           {/* Auth Layout */}
           <Route path="/signin" element={<SignIn />} />
           <Route path="/signup" element={<SignUp />} />
+
+          <Route path="/signup-success" element={<SignUpSuccess />} />
 
           {/* Fallback Route */}
           <Route path="*" element={<NotFound />} />
